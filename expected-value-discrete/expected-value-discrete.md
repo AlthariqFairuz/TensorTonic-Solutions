@@ -245,7 +245,7 @@ $$
 
 Expected value is central to decision theory and risk analysis.
 
-**Example:** A game pays \$1 with probability $0.3$ and \$1 otherwise. Entry costs \$1.
+**Example:** A game pays \$10 with probability $0.3$ and \$0 otherwise. Entry costs \$2.
 
 Expected winnings: $E[W] = 10(0.3) + 0(0.7) = 3$
 
