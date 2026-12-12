@@ -1,20 +1,10 @@
 import numpy as np
 
-def calculate_eigenvalues(matrix):
+def calculate_eigenvalues(matrix: list) -> np.ndarray:
     """
-    Calculate eigenvalues of a square matrix.
+    Returns a sorted NumPy array of real eigenvalues.
     """
     # Write code here
-    try:
-        matrix = np.asarray(matrix, dtype=float)
-    except (ValueError, TypeError):
-        return None
-    
-    if matrix.ndim != 2 or matrix.shape[0] != matrix.shape[1]:
-        return None
-    if matrix.shape[0] == 0:
-        return np.array([], dtype=complex)
-    eigenvals = np.linalg.eigvals(matrix)
-    eigenvals = eigenvals[np.lexsort((eigenvals.imag, eigenvals.real))]
-    return eigenvals
-    
+    matrix = np.asarray(matrix, dtype=float)
+    eigenVal = np.linalg.eigvals(matrix)
+    return np.sort(eigenVal.real)
