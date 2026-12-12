@@ -4,13 +4,14 @@ def bootstrap_mean(x: list, n_bootstrap: int = 1000, ci: float = 0.95, seed: int
     """
     Returns a dictionary with bootstrap_mean, lower, and upper.
     """
-    values = np.asarray(x, dtype=float)
+    x = np.array(x)
+    
     rng = np.random.default_rng(seed)
-    indices = rng.integers(0, values.size, size=(n_bootstrap, values.size))
-    means = values[indices].mean(axis=1)
-    alpha = (1 - ci) / 2
-    return {
-        "bootstrap_mean": float(means.mean()),
-        "lower": float(np.quantile(means, alpha)),
-        "upper": float(np.quantile(means, 1 - alpha)),
-    }
+    index_matrix = rng.integers(0, x.size, size=(n_bootstrap, x.size))
+
+    boot_mean = np.mean(x[index_matrix], axis=1)
+    boot_mean = np.sort(boot_mean)
+    alpha = 1 - ci
+    lower, upper = np.quantile(boot_mean, [(alpha / 2), (1 - alpha / 2)])
+
+    return {"bootstrap_mean": np.mean(boot_mean), "lower": lower, "upper": upper}
