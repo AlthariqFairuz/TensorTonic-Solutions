@@ -29,7 +29,7 @@ def classification_metrics(y_true: list[int], y_pred: list[int], average: str = 
 
     elif average == "binary":
         precision = recall = f1 = 0
-        if pos_label in labels:
+        if pos_label in labels: # cek class yg positive utk case bianry
             precision, recall, f1 = f1_score(
                 tp[pos_label], fp[pos_label], fn[pos_label]
             )
