@@ -81,6 +81,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Build an MCP Tool Descriptor](https://www.tensortonic.com/projects/mcp-server/mcp-build-tool?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Build an MCP Request](https://www.tensortonic.com/projects/mcp-server/mcp-validate-request?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Split Documents into Retrieval Chunks](https://www.tensortonic.com/projects/rag-agent/rag-load-documents?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
+| [Write the Symmetric Contrastive Loss](https://www.tensortonic.com/projects/tiny-clip/clip-contrastive-loss?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Build the Scaled Similarity Matrix](https://www.tensortonic.com/projects/tiny-clip/clip-similarity-matrix?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Identity Block](https://www.tensortonic.com/research/resnet/resnet-identity-block?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a ResNet identity block with a three-layer bottleneck branch, batch normalization, ReLU, and an unchanged skip path. |
 | [Vanishing Gradients](https://www.tensortonic.com/research/rnn/rnn-vanishing-gradients?utm_source=github&utm_medium=community&utm_campaign=solutions) | Simulate vanishing or exploding RNN gradients by repeatedly applying the hidden matrix's spectral norm. |
